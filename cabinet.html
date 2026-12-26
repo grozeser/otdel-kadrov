@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Входящие заявки — Отдел кадров</title>
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/cabinet.js"></script>
+</head>
+<body>
+  <header class="site-header"><div class="top wrap"><a class="brand" href="/" aria-label="Отдел кадров, главная"><span class="mark" aria-hidden="true">ОК</span> Отдел кадров</a><div class="top-tools"><a class="demo-link" href="/demo">Демопрофили</a><button type="button" class="theme-toggle" data-theme-toggle>Тема</button></div></div></header>
+  <div class="wrap profile-bar" data-profile hidden></div>
+  <main class="wrap section dashboard">
+    <p class="label">Кабинет команды</p>
+    <div class="dashboard-title">
+      <h1>Входящие заявки</h1>
+      <button class="button outline" id="refresh" type="button">Обновить список</button>
+    </div>
+    <p id="staff-demo-note" hidden></p>
+    <details class="analytics" id="analytics">
+      <summary>Аналитика обращений</summary>
+      <div class="analytics-total" role="status">Загружаем данные…</div>
+      <div class="analytics-grid"></div>
+    </details>
+    <div class="queue-metrics" aria-label="Очереди заявок">
+      <button type="button" data-queue="" aria-pressed="false">Все заявки <strong>0</strong></button>
+      <button type="button" data-queue="new" aria-pressed="false">Новые <strong>0</strong></button>
+      <button type="button" data-queue="active" aria-pressed="false">В работе <strong>0</strong></button>
+      <button type="button" data-queue="done" aria-pressed="false">Завершённые <strong>0</strong></button>
+    </div>
+    <div class="dashboard-filters">
+      <label>Поиск по номеру, имени или услуге<input id="search" type="search" placeholder="Например, 12"></label>
+      <div><label for="status-filter">Статус</label><select id="status-filter">
+        <option value="">Все заявки</option>
+        <option value="new">Новые</option>
+        <option value="active">В работе</option>
+        <option value="done">Завершённые</option>
+      </select></div>
+    </div>
+    <p id="status" role="status"></p>
+    <section class="inbox" id="inbox" aria-label="Последние заявки"></section>
+  </main>
+<footer class="site-footer"><div class="wrap footer-layout"><div><a class="brand" href="/"><span class="mark" aria-hidden="true">ОК</span> Отдел кадров</a><p>Кадровый консалтинг · ИП Безух Т. С.</p></div><nav aria-label="Навигация в подвале"><a href="/#services">Услуги</a><a href="/#about">Как мы работаем</a><a href="/demo">Демопрофили</a></nav><div><a class="button primary" href="/#request">Оставить заявку ↗</a><p>Конкурсный прототип. Используйте вымышленные данные.</p></div></div></footer>
+</body>
+</html>
+
+

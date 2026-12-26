@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Конкурсный прототип сайта консалтинговой компании «Отдел кадров».">
+  <meta name="robots" content="noindex">
+  <title>Отдел кадров — консалтинг для бизнеса</title>
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержанию</a>
+  <header class="site-header"><div class="top wrap"><a class="brand" href="/" aria-label="Отдел кадров, главная"><span class="mark" aria-hidden="true">ОК</span> Отдел кадров</a><nav aria-label="Разделы сайта"><a href="#services">Услуги</a><a href="#finder">Подбор</a><a href="#about">О компании</a></nav><div class="top-tools"><a class="demo-link" href="/demo">Демопрофили</a><button type="button" class="theme-toggle" data-theme-toggle>Тема</button><a class="button compact outline header-apply" href="#request">Оставить заявку <span aria-hidden="true">↗</span></a></div></div></header>
+  <div class="wrap profile-bar" data-profile hidden></div>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="heading">
+      <div class="hero-copy">
+        <p class="label">Кадровый консалтинг</p>
+        <h1 id="heading">Помогаем с наймом<br>и адаптацией</h1>
+        <p class="lead">Если вакансия долго открыта, новички уходят или задачи застревают между отделами, разберёмся в причинах и предложим, что изменить.</p>
+        <div class="actions"><a class="button primary" href="#request">Оставить заявку <span aria-hidden="true">↗</span></a><a href="#finder">Подобрать услугу ↓</a><a href="/demo">Попробовать демо ↗</a></div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><img src="/hero.webp" srcset="/hero-mobile.webp 720w, /hero.webp 1240w" sizes="(max-width: 700px) 94vw, 65vw" alt="" width="1240" height="827" fetchpriority="high"></div>
+    </section>
+    <nav class="wrap section-links" aria-label="Разделы сайта">
+      <a href="#services">Услуги <span aria-hidden="true">↘</span></a>
+      <a href="#finder">Подбор по задаче <span aria-hidden="true">↘</span></a>
+      <a href="#about">Как мы работаем <span aria-hidden="true">↘</span></a>
+    </nav>
+    <section class="wrap section" id="services" aria-labelledby="service-title">
+      <p class="label">Услуги</p><h2 id="service-title">С какой задачей помочь?</h2>
+      <p class="muted">Направления приведены для демонстрации. Перечень услуг уточняется у компании.</p>
+      <div class="service-grid">
+        <article class="card"><h3>Сложно найти сотрудника</h3><p class="service-name">Подбор персонала</p><p><strong>Что делаем.</strong> Уточняем задачи должности, составляем профиль и критерии отбора.</p><p><strong>Что вы получите.</strong> Профиль вакансии и план поиска с критериями оценки кандидатов.</p><a href="#request" data-service="Подбор персонала">Обсудить подбор ↗</a></article>
+        <article class="card"><h3>Новички долго входят в работу</h3><p class="service-name">Адаптация сотрудников</p><p><strong>Что делаем.</strong> Разбираем первые недели сотрудника, точки потери времени и роль наставника.</p><p><strong>Что вы получите.</strong> План первого месяца с задачами и контрольными встречами.</p><a href="#request" data-service="Адаптация сотрудников">Обсудить адаптацию ↗</a></article>
+        <article class="card"><h3>Задачи застревают между отделами</h3><p class="service-name">Кадровый аудит</p><p><strong>Что делаем.</strong> Смотрим, как распределены обязанности и где возникают задержки.</p><p><strong>Что вы получите.</strong> Список проблем с приоритетами и порядок дальнейших действий.</p><a href="#request" data-service="Кадровый аудит">Обсудить аудит ↗</a></article>
+      </div>
+    </section>
+    <section class="finder" id="finder" aria-labelledby="finder-title">
+      <div class="wrap section finder-grid">
+        <div><p class="label">Подбор услуги</p><h2 id="finder-title">С чего начать?</h2><p>Выберите знакомую ситуацию и посмотрите, какой результат можно обсудить на консультации.</p>
+        <div id="finder-options" class="finder-options" hidden>
+          <button type="button" aria-pressed="false" data-scenario="hire">Нужно закрыть вакансию</button>
+          <button type="button" aria-pressed="false" data-scenario="onboard">Новички долго входят в работу</button>
+          <button type="button" aria-pressed="false" data-scenario="audit">Задачи теряются между сотрудниками</button>
+        </div><noscript><p><a href="#services">Посмотреть направления работы</a></p></noscript></div>
+        <div class="finder-result"><p class="label">Пример результата</p><div role="status" id="finder-result">Выберите ситуацию, чтобы увидеть пример.</div>
+          <p id="finder-demo-note" hidden>Подставим вымышленные данные. Перед отправкой их можно изменить.</p>
+          <a class="button primary" href="#request" id="finder-apply" hidden>Обсудить эту задачу ↗</a>
+        </div>
+      </div>
+    </section>
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="wrap section about-grid">
+        <div><p class="label">О компании</p><h2 id="about-title">Отдел кадров</h2><p>Консалтинговая компания ИП Безух Т. С. Если вы пока не знаете, какая услуга нужна, опишите задачу в свободной форме.</p></div>
+        <div><h3>Что происходит после обращения</h3><ol><li>Специалист знакомится с описанием задачи.</li><li>На консультации вы обсуждаете ситуацию и желаемый результат.</li><li>Компания предлагает объём работы и следующие шаги.</li></ol></div>
+      </div>
+    </section>
+    <section class="wrap section request-grid" id="request">
+      <div><p class="label">Контакты</p><h2>Заявка на консультацию</h2><p>Оставьте контакт и в двух словах опишите задачу. После отправки получите номер заявки.</p></div>
+      <form id="request-form" method="post" action="/api/requests">
+        <noscript><p>Для отправки заявки включите JavaScript в браузере.</p></noscript>
+        <fieldset class="task-picker" id="task-picker" hidden>
+          <legend>Демо-варианты задачи</legend>
+          <p>Выберите пример, чтобы заполнить форму вымышленными данными.</p>
+          <div class="task-options">
+            <button type="button" data-demo-task="hire" aria-pressed="false">Найти сотрудника</button>
+            <button type="button" data-demo-task="onboard" aria-pressed="false">Адаптировать новичков</button>
+            <button type="button" data-demo-task="audit" aria-pressed="false">Разобрать процессы</button>
+          </div>
+          <p id="preset-status" role="status"></p>
+        </fieldset>
+        <label>Имя <input name="name" required maxlength="80" autocomplete="off"></label>
+        <div class="split">
+          <label>Способ связи <select name="channel"><option>Почта</option><option>Телефон</option><option>Telegram</option></select></label>
+          <label><span id="contact-label">Электронная почта</span> <input name="contact" type="email" placeholder="demo@example.com" required maxlength="120" autocomplete="off"></label>
+        </div>
+        <label>Направление <select name="service"><option value="">Помогите выбрать</option><option>Подбор персонала</option><option>Адаптация сотрудников</option><option>Кадровый аудит</option></select></label>
+        <label>Кратко опишите задачу <textarea name="message" rows="4" required maxlength="1000" aria-describedby="message-hint"></textarea></label>
+        <p class="field-hint" id="message-hint">Укажите, что хочется изменить. Для демо подойдёт вымышленная ситуация.</p>
+        <label class="check"><input type="checkbox" name="demo" required> Использую только вымышленные данные</label>
+        <p class="error" id="error" role="alert"></p>
+        <button class="button primary" type="submit">Отправить заявку <span aria-hidden="true">↗</span></button>
+      </form>
+      <div class="confirmation" id="confirmation" tabindex="-1" hidden>
+        <h3>Заявка принята</h3><p id="receipt"></p><p id="receipt-account" hidden><a href="/my">Проверить статус в «Моих заявках» ↗</a></p><button class="button outline" id="another" type="button">Создать ещё одну заявку</button>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-layout"><div><a class="brand" href="/"><span class="mark" aria-hidden="true">ОК</span> Отдел кадров</a><p>Кадровый консалтинг · ИП Безух Т. С.</p></div><nav aria-label="Навигация в подвале"><a href="/#services">Услуги</a><a href="/#about">Как мы работаем</a><a href="/demo">Демопрофили</a></nav><div><a class="button primary" href="/#request">Оставить заявку ↗</a><p>Конкурсный прототип. Используйте вымышленные данные.</p></div></div></footer>
+</body>
+</html>
+
+
+
